@@ -1,0 +1,9 @@
+[
+  {
+    "id": "suggestion-riverside-detour",
+    "crossingId": "crossing-riverside",
+    "routeId": "route-riverside-detour",
+    "estimatedTimeSavedSeconds": 90,
+    "reason": "The alternate sample route avoids the predicted crossing wait."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "station-central",
+    "name": "Central Station",
+    "location": { "latitude": 12.9716, "longitude": 77.5946 }
+  },
+  {
+    "id": "station-riverside",
+    "name": "Riverside Halt",
+    "location": { "latitude": 12.9760, "longitude": 77.6000 }
+  }
+]

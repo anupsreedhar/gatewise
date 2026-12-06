@@ -1,0 +1,55 @@
+[
+  {
+    "id": "route-riverside-fast",
+    "originLabel": "Central Station",
+    "destinationLabel": "Riverside Market",
+    "path": [
+      { "latitude": 12.9716, "longitude": 77.5946 },
+      { "latitude": 12.9755, "longitude": 77.5992 },
+      { "latitude": 12.9800, "longitude": 77.6030 }
+    ],
+    "distanceMeters": 5100,
+    "estimatedTravelSeconds": 780,
+    "crossingImpacts": [
+      {
+        "crossingId": "crossing-riverside",
+        "predictedWait": { "minimumSeconds": 120, "maximumSeconds": 240 },
+        "displayOrder": 0
+      }
+    ],
+    "isRecommended": false,
+    "recommendationReason": null
+  },
+  {
+    "id": "route-riverside-detour",
+    "originLabel": "Central Station",
+    "destinationLabel": "Riverside Market",
+    "path": [
+      { "latitude": 12.9716, "longitude": 77.5946 },
+      { "latitude": 12.9681, "longitude": 77.5886 },
+      { "latitude": 12.9800, "longitude": 77.6030 }
+    ],
+    "distanceMeters": 6400,
+    "estimatedTravelSeconds": 930,
+    "crossingImpacts": [],
+    "isRecommended": false,
+    "recommendationReason": null
+  },
+  {
+    "id": "route-riverside-alternative",
+    "originLabel": "Central Station",
+    "destinationLabel": "Hillview Park",
+    "path": [],
+    "distanceMeters": 6900,
+    "estimatedTravelSeconds": 900,
+    "crossingImpacts": [
+      {
+        "crossingId": "crossing-riverside-north",
+        "predictedWait": null,
+        "displayOrder": 0
+      }
+    ],
+    "isRecommended": false,
+    "recommendationReason": null
+  }
+]

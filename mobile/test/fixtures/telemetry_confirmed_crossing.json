@@ -1,0 +1,15 @@
+{
+  "id": "crossing-test-telemetry",
+  "name": "Simulated Telemetry Test Crossing",
+  "location": null,
+  "stationIds": [],
+  "statusSnapshot": {
+    "status": "CLOSED",
+    "evidence": "TELEMETRY_CONFIRMED",
+    "updatedAt": "2026-11-28T03:19:00Z",
+    "explanation": "Simulated test-only telemetry fixture."
+  },
+  "trainObservationIds": [],
+  "predictedWait": null,
+  "updatedAt": "2026-11-28T03:19:00Z"
+}

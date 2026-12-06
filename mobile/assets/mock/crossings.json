@@ -1,0 +1,40 @@
+[
+  {
+    "id": "crossing-riverside",
+    "name": "Riverside Level Crossing",
+    "location": { "latitude": 12.9718, "longitude": 77.5948 },
+    "stationIds": ["station-central"],
+    "statusSnapshot": {
+      "status": "APPROACHING",
+      "evidence": "PREDICTED",
+      "updatedAt": "2026-11-28T03:19:00Z",
+      "explanation": "A sample train is approaching from the east."
+    },
+    "trainObservationIds": ["train-12627", "train-16591"],
+    "predictedWait": { "minimumSeconds": 120, "maximumSeconds": 240 },
+    "updatedAt": "2026-11-28T03:19:00Z"
+  },
+  {
+    "id": "crossing-riverside-north",
+    "name": "Riverside North Crossing",
+    "location": { "latitude": 12.9755, "longitude": 77.5992 },
+    "stationIds": ["station-riverside"],
+    "statusSnapshot": {
+      "status": "OPEN",
+      "evidence": "PREDICTED",
+      "updatedAt": "2026-11-28T03:19:00Z",
+      "explanation": "No sample train is currently approaching."
+    },
+    "trainObservationIds": [],
+    "updatedAt": "2026-11-28T03:19:00Z"
+  },
+  {
+    "id": "crossing-hillview",
+    "name": "Hillview Crossing",
+    "location": { "latitude": 12.9681, "longitude": 77.5886 },
+    "stationIds": [],
+    "statusSnapshot": null,
+    "trainObservationIds": [],
+    "updatedAt": null
+  }
+]
